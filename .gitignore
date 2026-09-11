@@ -3,3 +3,6 @@ gen-out/
 dropin/
 verify/target/
 dependency-reduced-pom.xml
+
+# PRP folder - may carry user-internal notes and paths, keep out of the public repo
+prp/
